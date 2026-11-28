@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/WiggleCodes">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=50&lines=%3E+whoami;Senior+IT+Engineer+%26+Developer+%F0%9F%9B%A0%EF%B8%8F;Mentoring+the+next+1st+Line+Engineer+%F0%9F%8E%93;Making+desktop+pets+with+Bitty+Buddies+%F0%9F%90%BE;Proxmox+%E2%80%A2+Windows+Server+%E2%80%A2+Entra+ID;Shipped%3A+10+AI+villagers+in+Minecraft+%E2%9C%85;Fixing+broken+Minecraft+mods+for+fun+%F0%9F%A7%A9" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=50&lines=%3E+whoami;Senior+IT+Engineer+%26+Developer+%F0%9F%9B%A0%EF%B8%8F;Mentoring+the+next+1st+Line+Engineer+%F0%9F%8E%93;Making+desktop+pets+with+Bitty+Buddies+%F0%9F%90%BE;3x+QNAP+%E2%80%A2+Windows+Server+%E2%80%A2+Entra+ID;Shipped%3A+10+AI+villagers+in+Minecraft+%E2%9C%85;Fixing+broken+Minecraft+mods+for+fun+%F0%9F%A7%A9" alt="Typing SVG" />
   </a>
 </p>
 
@@ -42,7 +42,7 @@
   "open_to":      "lending a helping hand — just ask",
   "homelab":      "always growing, never finished",
   "coffee_level": "critical ☕",
-  "fun_fact":     "my NAS has more uptime than I do"
+  "fun_fact":     "my three QNAPs have more uptime than I do"
 }
 ```
 
@@ -134,27 +134,30 @@ My favourite thing of all? **Fixing Minecraft mods.** Crashes on launch, broken 
 ```mermaid
 flowchart LR
     NET((🌐 Internet)) --> UDM[🛡️ UniFi Dream Machine<br/><sub>firewall · VLANs · DNS</sub>]
-    UDM --> PVE[🧱 Proxmox Cluster<br/><sub>pve · Wanix2</sub>]
-    UDM --> HP[🖥️ HP Server<br/><sub>compute</sub>]
-    UDM --> NAS[💾 QNAP NAS<br/><sub>storage · containers</sub>]
-    UDM --> PC[🎮 GPU Workstation<br/><sub>dev · local AI</sub>]
+    UDM --> PC[🎮 GPU Workstation<br/><sub>dev · gaming</sub>]
 
-    PVE --> SHIRE[🏡 TheShire<br/><sub>Windows Server 2025</sub>]
-    PVE --> PB[🔐 Passbolt · Mailpit]
-    SHIRE -. joined .-> ENTRA[☁️ Microsoft Entra ID]
+    subgraph QNAPS[💾 QNAP Fleet ×3]
+        direction TB
+        Q1[💾 QNAP #1]
+        Q2[💾 QNAP #2]
+        Q3[💾 QNAP #3]
+    end
+    UDM --> QNAPS
 
-    NAS --> PT[🎮 Pterodactyl + Wings]
-    NAS --> LC[🎯 LanCache · Steam]
-    NAS --> ZM[🎫 Zammad Helpdesk]
-    NAS --> MCP[🤖 MCP Agent]
-    HP -. backups .-> NAS
+    QNAPS --> PT[🎮 Pterodactyl + Wings]
+    QNAPS --> LC[🎯 LanCache · Steam]
+    QNAPS --> ZM[🎫 Zammad Helpdesk]
+    QNAPS --> ARC[📨 Open Archiver · Mail-Archiver]
+    QNAPS --> MON[📈 Checkmate · Databasement]
+    QNAPS --> MCP[🤖 MCP Agent]
 
     PC --> MC[🏘️ Minecraft AI Village]
 
     classDef core fill:#302b63,stroke:#00f7ff,color:#fff;
     classDef svc fill:#0f0c29,stroke:#00ff9d,color:#fff;
-    class UDM,PVE,HP,NAS,PC core;
-    class SHIRE,PB,ENTRA,PT,LC,ZM,MCP,MC svc;
+    class UDM,PC,Q1,Q2,Q3 core;
+    class PT,LC,ZM,ARC,MON,MCP,MC svc;
+    style QNAPS fill:#0f0c29,stroke:#00f7ff,color:#00f7ff
 ```
 
 <!-- ═══════════════════════ TECH ═══════════════════════ -->
@@ -169,7 +172,6 @@ flowchart LR
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
   <img src="https://img.shields.io/badge/UniFi-0559C9?style=for-the-badge&logo=ubiquiti&logoColor=white" />
   <img src="https://img.shields.io/badge/QNAP-1E3A8A?style=for-the-badge&logo=files&logoColor=white" />
@@ -219,8 +221,7 @@ Training up a **1st Line IT Support Engineer** — triage, ticket hygiene, AD & 
 - 🐳 Self-hosts a Steam cache because waiting for downloads is for other people
 - 🤖 Has 10 AI villagers who probably gossip about him
 - 🧩 Will fix your Minecraft mod before you've finished describing the crash
-- 💾 Treats "the NAS" as a member of the household
-- 🏡 Named his Windows Server **TheShire**, because every homelab needs a hobbit hole
+- 💾 Treats all three NASes as members of the household
 - 🎫 Runs a full helpdesk at home, so even the house has tickets
 - 🔥 Breaks things on purpose at home so they don't break at work
 
