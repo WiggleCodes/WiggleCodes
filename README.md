@@ -145,8 +145,6 @@ flowchart LR
     UDM --> QNAPS
 
     QNAPS --> PT[🎮 Pterodactyl + Wings]
-    QNAPS --> LC[🎯 LanCache · Steam]
-    QNAPS --> ZM[🎫 Zammad Helpdesk]
     QNAPS --> ARC[📨 Open Archiver · Mail-Archiver]
     QNAPS --> MON[📈 Checkmate · Databasement]
     QNAPS --> MCP[🤖 MCP Agent]
@@ -156,7 +154,7 @@ flowchart LR
     classDef core fill:#302b63,stroke:#00f7ff,color:#fff;
     classDef svc fill:#0f0c29,stroke:#00ff9d,color:#fff;
     class UDM,PC,Q1,Q2,Q3 core;
-    class PT,LC,ZM,ARC,MON,MCP,MC svc;
+    class PT,ARC,MON,MCP,MC svc;
     style QNAPS fill:#0f0c29,stroke:#00f7ff,color:#00f7ff
 ```
 
@@ -218,11 +216,9 @@ Training up a **1st Line IT Support Engineer** — triage, ticket hygiene, AD & 
 <summary><b>⚡ &nbsp;Fun facts</b></summary>
 <br>
 
-- 🐳 Self-hosts a Steam cache because waiting for downloads is for other people
 - 🤖 Has 10 AI villagers who probably gossip about him
 - 🧩 Will fix your Minecraft mod before you've finished describing the crash
 - 💾 Treats all three NASes as members of the household
-- 🎫 Runs a full helpdesk at home, so even the house has tickets
 - 🔥 Breaks things on purpose at home so they don't break at work
 
 </details>
